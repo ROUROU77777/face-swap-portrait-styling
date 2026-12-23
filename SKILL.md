@@ -30,6 +30,8 @@ description: 垫图出图：图1 是用户本人照片、图2 是写真模板，
 ## 提示词（原样使用，不改写）
 
 ```
+这是换脸任务，不是生成新人物：画面里的人物必须是图1 这个人。
+（English, if the platform prefers short prompts: This is a face-swap task, not a new character. The person must be the same person as reference 1. Keep face identity, do not change composition.）
 图1只提供脸部身份：脸型、五官形状与比例位置、眉眼眼距、鼻梁鼻头、唇形、下颌线、肤色、辨识特征。
 图2是整张画面：构图、机位、角度、人物在画面中的位置与裁切、姿势与手势、服饰、发型、妆容、配饰、道具、背景、光影、色调，全部照图2原样。
 任务：把图2的脸换成图1这个人的脸，其余全部保持图2不变。
