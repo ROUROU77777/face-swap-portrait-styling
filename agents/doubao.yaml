@@ -1,0 +1,7 @@
+interface:
+  display_name: "垫图写真换脸"
+  short_description: "用写真模板把人物换成同款风格且保留长相"
+  default_prompt: "使用 $face-swap-portrait-styling 帮我完成……"
+
+policy:
+  allow_implicit_invocation: true
